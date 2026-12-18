@@ -1,3 +1,1 @@
-# should
-
-You should not use this package.
+See shoulda instead: https://github.com/AlekSi/shoulda
